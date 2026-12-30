@@ -15,10 +15,10 @@ export const eteContent: Record<string, Record<string, Section>> = {
     },
     contact: {
       title: ['Контакти','Контакты','Contact'],
-      text: ['Напишіть нам або завітайте на консультацію у Варшаві.','Напишите нам или приходите на консультацию в Варшаве.','Email us or visit us for a consultation in Warsaw.'],
-      email: same('office@eieu.pl'), phone: same('+48 575 377 844'),
+      text: ['Напишіть нам або завітайте на консультацію у Лодзі.','Напишите нам или приходите на консультацию в Лодзи.','Email us or visit us for a consultation in Łódź.'],
+      email: same('etecollab@gmail.com'), phone: same('+48 575 377 844'),
       phoneLabel: ['Працевлаштування','Трудоустройство','Employment'],
-      address: same('ul. Grochowska 23/31, 03-822 Warszawa, Polska'),
+      address: same('Aleja T. Kościuszki 80/82 / 301, 90-437 Łódź, Polska'),
       socialUrl: same('https://www.facebook.com/ETEConsultingOfficial/'),
       socialLabel: same('ETE Consulting · Facebook'),
       philippinesUrl: same('https://www.facebook.com/ETEConsultingPH/'),
@@ -42,7 +42,7 @@ export const eteContent: Record<string, Record<string, Section>> = {
   about: {
     hero: {
       title: ['Про ETE Consulting','Об ETE Consulting','About ETE Consulting'],
-      text: ['Міжнародна команда з консультаційним офісом у Варшаві.','Международная команда с консультационным офисом в Варшаве.','An international consultancy with a Warsaw consultation office.'],
+      text: ['Міжнародна команда з консультаційним офісом у Лодзі.','Международная команда с консультационным офисом в Лодзи.','An international consultancy with a consultation office in Łódź.'],
     },
   },
   education: {

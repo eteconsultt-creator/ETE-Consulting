@@ -73,7 +73,7 @@ h3 { font-size: 1.22rem; letter-spacing: -.025em; }
 .service-panel .button { background: var(--blue); color: var(--surface); }
 .service-panel .button:hover { background: var(--navy); }
 .logo { object-fit: contain; }
-.site-nav, .languages { display: flex; gap: clamp(.5rem, 1vw, 1.2rem); align-items: center; font-weight: 750; }
+.site-nav { display: flex; gap: clamp(.5rem, 1vw, 1.2rem); align-items: center; font-weight: 750; }
 .nav-shell { justify-self: center; }
 .nav-shell .nav-mobile-toggle { display: none; }
 .nav-group { position: relative; }
@@ -86,9 +86,6 @@ h3 { font-size: 1.22rem; letter-spacing: -.025em; }
 .nav-panel a { display: block; min-height: 44px; padding: .6rem .7rem; border-radius: .3rem; }
 .nav-panel a:hover, .nav-panel a:focus-visible { background: var(--soft); }
 .site-nav [aria-current] { color: var(--blue); text-decoration: underline; text-underline-offset: .35em; }
-.languages { justify-self: end; gap: .25rem; }
-.languages a { display: grid; place-items: center; min-width: 44px; min-height: 44px; font-size: .82rem; border-radius: 6px; }
-.languages [aria-current] { background: var(--accent); }
 .hero { display: grid; align-items: center; }
 .hero.with-photo { grid-template-columns: minmax(0, .93fr) minmax(0, 1fr); gap: 2rem; }
 .hero-information { border-bottom: 1px solid var(--line); }
@@ -237,7 +234,6 @@ textarea { resize: vertical; }
   .site-nav { display: none; }
   .site-nav[data-mobile-open=true] { display: grid; gap: .2rem; padding-block: .3rem .6rem; }
   .nav-panel { position: static; min-width: 0; margin-inline-start: .5rem; box-shadow: none; }
-  .languages { grid-row: 1; grid-column: 2; }
   .footer-inner { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 700px) {
@@ -277,8 +273,6 @@ textarea { resize: vertical; }
   .footer-legal { column-gap: .85rem; }
 }
 @media (max-width: 420px) {
-  .languages { gap: 0; }
-  .languages a { min-width: 36px; }
 }
 @media (prefers-reduced-motion: no-preference) {
   .button { transition: background-color var(--motion-fast) var(--ease-out), transform var(--motion-fast) var(--ease-out); }

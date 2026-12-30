@@ -34,7 +34,7 @@ export const aboutSections: Record<string, Record<string, Record<string, string>
     },
     "consultation": {
       "title": "З чого почати?",
-      "text": "Для пошуку роботи або підбору персоналу заповніть відповідну форму. Щодо навчання, переїзду й заходів напишіть нам на пошту. Перед візитом до Варшави узгодьте час зустрічі.",
+      "text": "Для пошуку роботи або підбору персоналу заповніть відповідну форму. Щодо навчання, переїзду й заходів напишіть нам на пошту. Перед візитом до Лодзі узгодьте час зустрічі.",
       "processTitle": "Підбір персоналу на практиці"
     }
   },
@@ -72,7 +72,7 @@ export const aboutSections: Record<string, Record<string, Record<string, string>
     },
     "consultation": {
       "title": "С чего начать?",
-      "text": "Для поиска работы или подбора сотрудников заполните подходящую форму. По вопросам учёбы, переезда и мероприятий напишите нам на почту. Перед визитом в Варшаве согласуйте время встречи.",
+      "text": "Для поиска работы или подбора сотрудников заполните подходящую форму. По вопросам учёбы, переезда и мероприятий напишите нам на почту. Перед визитом в офис в Лодзи согласуйте время встречи.",
       "processTitle": "Подбор персонала на практике"
     }
   },
@@ -110,7 +110,7 @@ export const aboutSections: Record<string, Record<string, Record<string, string>
     },
     "consultation": {
       "title": "Where to start",
-      "text": "Use the relevant form to find a job or recruit staff. For education, relocation or events, email us. Please arrange a time before visiting our consultation office in Warsaw.",
+      "text": "Use the relevant form to find a job or recruit staff. For education, relocation or events, email us. Please arrange a time before visiting our consultation office in Łódź.",
       "processTitle": "Recruitment in practice"
     }
   },
@@ -148,7 +148,7 @@ export const aboutSections: Record<string, Record<string, Record<string, string>
     },
     "consultation": {
       "title": "Od czego zacząć?",
-      "text": "Aby znaleźć pracę lub pracowników, skorzystaj z odpowiedniego formularza. W sprawie studiów, przeprowadzki lub wydarzeń napisz do nas. Przed wizytą w Warszawie umów termin spotkania.",
+      "text": "Aby znaleźć pracę lub pracowników, skorzystaj z odpowiedniego formularza. W sprawie studiów, przeprowadzki lub wydarzeń napisz do nas. Przed wizytą w Łodzi umów termin spotkania.",
       "processTitle": "Rekrutacja w praktyce"
     }
   }

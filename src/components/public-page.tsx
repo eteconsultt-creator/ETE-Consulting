@@ -9,7 +9,7 @@ import { cookies, headers } from 'next/headers';
 import { CookieBanner } from './cookie-banner';
 import { COOKIE_PREFERENCES, readCookieChoices } from '@/lib/cookie-preferences';
 import Image from 'next/image';
-import { ArrowDown, ArrowRight, ChevronDown, Mail, MapPin, Phone, Plus } from 'lucide-react';
+import { ArrowDown, ArrowRight, ChevronDown, Mail, MapPin, Plus } from 'lucide-react';
 import { notFound } from 'next/navigation';
 import { getContent, safeImage, secureLink, siteOrigin, type Fields } from '@/lib/content';
 import { locales, localeLabels, localeNames, publicPath, type Locale, type Slug } from '@/lib/locales';
@@ -21,19 +21,19 @@ import { forgetLanguage } from '@/lib/cookie-actions';
 import { privacyCopy } from '@/lib/privacy-copy';
 import { approvedConsents, noticeSlug, noticeVersion } from '@/lib/privacy-state';
 
-function LanguageLinks({ locale, slug, preview, vacancy, application }: { locale: Locale; slug: Slug; preview: boolean; vacancy?: Vacancy | null; application?: { id: string } | null }) {
+function languageGroup({ locale, slug, preview, vacancy, application }: { locale: Locale; slug: Slug; preview: boolean; vacancy?: Vacancy | null; application?: { id: string } | null }) {
   const href = (lang: Locale) => {
     const query = new URLSearchParams({ language: 'set' });
     if (preview) query.set('preview', '1');
     if (application && lang === locale) query.set('vacancy', application.id);
     return publicPath(lang, slug) + (vacancy?.locale === lang ? '/' + vacancy.id : '') + '?' + query;
   };
-  return <nav className="languages" aria-label={messages[locale].languages}>
-    {locales.map(lang => <a key={lang} lang={lang} hrefLang={lang} aria-label={localeLabels[lang] + ' · ' + localeNames[lang]}
-      aria-current={lang === locale ? 'true' : undefined} href={href(lang)}>
-      {localeLabels[lang]}
-    </a>)}
-  </nav>;
+  return {
+    id: 'languages',
+    label: localeLabels[locale],
+    accessibleLabel: messages[locale].languages + ' ' + localeLabels[locale],
+    links: locales.map(lang => ({ lang, href: href(lang), label: localeNames[lang], current: lang === locale })),
+  };
 }
 
 function entries(fields: Fields) {
@@ -113,7 +113,6 @@ export async function PublicPage({ locale, slug, preview, vacancy, application, 
   ] as const;
   const email = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact.email) ? contact.email : '';
   const address = contact.address?.trim();
-  const phone = contact.phone && /^[+\d ().-]{7,30}$/.test(contact.phone) ? contact.phone : '';
   const b2bEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact.b2bEmail) ? contact.b2bEmail : '';
   const copy = {
     pl: { work: 'Szukam pracy', hire: 'Szukam pracowników', general: 'Wyślij ogólne zgłoszenie', closed: 'Nie przyjmujemy już zgłoszeń na tę ofertę.', details: 'O ofercie', menu: 'Menu', media: 'Brak publikacji.' },
@@ -168,8 +167,8 @@ export async function PublicPage({ locale, slug, preview, vacancy, application, 
     <header className="site-header">
       <div className="shell header-inner">
         <a className="brand" href={path('home')} aria-current={home ? 'page' : undefined}>{brand}</a>
-        <SiteNavigation label={t.navigation} menu={copy.menu} groups={menuGroups} contact={nav.contact}/>
-        <LanguageLinks locale={locale} slug={slug} preview={preview} vacancy={vacancy} application={application}/>
+        <SiteNavigation label={t.navigation} menu={copy.menu} groups={menuGroups} contact={nav.contact}
+          languages={languageGroup({ locale, slug, preview, vacancy, application })}/>
         <a className="button header-contact" href="#contact">{nav.contact}<ArrowRight size={17} aria-hidden="true"/></a>
       </div>
     </header>
@@ -327,7 +326,6 @@ export async function PublicPage({ locale, slug, preview, vacancy, application, 
           <address className="footer-contact-list">
             {address && <div><MapPin size={16} aria-hidden="true"/><span>{contact.addressLabel && <><strong>{contact.addressLabel}</strong><br/></>}{address}</span></div>}
             {email && <a href={'mailto:' + email}><Mail size={16} aria-hidden="true"/>{email}</a>}
-            {phone && ['vacancies', 'job-seekers'].includes(slug) && <a href={'tel:' + phone.replace(/[ ().-]/g, '')}><Phone size={16} aria-hidden="true"/>{vacancyText.title} · {phone}</a>}
             {b2bEmail && slug === 'employers' && <a href={'mailto:' + b2bEmail}><Mail size={16} aria-hidden="true"/>{b2bEmail}</a>}
           </address>
           {company?.legalName && <details className="footer-company-details"><summary>{footerLabels.details}</summary><address className="prewrap">
@@ -335,7 +333,6 @@ export async function PublicPage({ locale, slug, preview, vacancy, application, 
             {(['nip', 'regon', 'krs', 'kraz'] as const).map(key => company[key] && <span key={key}><br/>{key === 'kraz' ? privacy.kraz : key.toUpperCase()} {company[key]}</span>)}
             {company.hours && <><br/>{company.hours}</>}
             {company.email && <><br/><a href={'mailto:' + company.email}>{company.email}</a></>}
-            {company.phone && <><br/><a href={'tel:' + company.phone.replace(/[ ().-]/g, '')}>{company.phone}</a></>}
             {registry && <><br/><a href={registry}>{privacy.registry}</a></>}
           </address></details>}
         </div>

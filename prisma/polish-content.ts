@@ -1,7 +1,7 @@
 ﻿export const polishContent: Record<string, Record<string, string>> = {
   'site.identity': { descriptor: 'Doradztwo międzynarodowe' },
   'site.navigation': { home: 'Strona główna', employers: 'Dla pracodawców', candidates: 'Dla kandydatów', about: 'O nas', services: 'Usługi', contact: 'Kontakt', privacy: 'Polityka prywatności', cookies: 'Polityka plików cookie', education: 'Edukacja', events: 'Wydarzenia i MICE', media: 'Media' },
-  'site.contact': { title: 'Kontakt', text: 'Napisz do nas lub skontaktuj się w sprawie konsultacji w Warszawie.', footer: 'Zatrudnienie, edukacja i doradztwo w Europie.', phoneLabel: 'Zatrudnienie', addressLabel: 'Adres konsultacji' },
+  'site.contact': { title: 'Kontakt', text: 'Napisz do nas lub skontaktuj się w sprawie konsultacji w Łodzi.', footer: 'Zatrudnienie, edukacja i doradztwo w Europie.', phoneLabel: 'Zatrudnienie', addressLabel: 'Adres konsultacji' },
   'site.company': { title: 'Dane agencji' },
   'home.hero': { title: 'Praca i rekrutacja w Polsce i Europie', text: 'Zobacz oferty pracy lub wybierz model rekrutacji dla swojej firmy.', imageAlt: 'Rozmowa kwalifikacyjna' },
   'home.paths': { employer: 'Jestem pracodawcą', employerText: 'Znajdź pracowników dla swojej firmy.', candidate: 'Szukam pracy', candidateText: 'Sprawdź możliwości zatrudnienia.', workAction: 'Szukam pracy', hireAction: 'Szukam pracowników' },
@@ -15,7 +15,7 @@
   'job-seekers.hero': { title: 'Znajdź pracę dla siebie', text: 'Opowiedz o swoim doświadczeniu i preferowanym grafiku. Pomożemy Ci zapoznać się z możliwościami.', cta: 'Wyślij zgłoszenie', imageAlt: 'Kandydat przy oknie w biurze' },
   'job-seekers.form': { title: 'Zgłoszenie kandydata', text: 'Podaj dane kontaktowe i preferowany rodzaj zatrudnienia.', submit: 'Wyślij zgłoszenie' },
   'job-seekers.employmentSupport': { title: 'Oferty pracy i zgłoszenia ogólne', item1: 'Zobacz oferty', detail1: 'Sprawdź otwarte oferty albo opowiedz o swoim doświadczeniu i preferowanym grafiku.', item2: 'Porozmawiaj o zatrudnieniu', detail2: 'Omów wymagania pracodawcy, warunki pracy i dokumenty potrzebne na kolejnym etapie.', text: 'EiEU opisuje bezpłatne pośrednictwo pracy dla osób przebywających już w Polsce lub innym kraju europejskim. Warunek pobytu w strefie Schengen dotyczy ofert zamieszczonych na stronie EiEU.' },
-  'about.hero': { title: 'O ETE Consulting', text: 'Doradztwo międzynarodowe z punktem konsultacyjnym w Warszawie.', cta: 'Zobacz nasze usługi' },
+  'about.hero': { title: 'O ETE Consulting', text: 'Doradztwo międzynarodowe z punktem konsultacyjnym w Łodzi.', cta: 'Zobacz nasze usługi' },
   'about.introduction': { title: 'Z kim współpracujemy', text: 'Współpracujemy z pracodawcami i osobami szukającymi pracy. Na początku ustalamy wymagania stanowiska, doświadczenie i preferowany grafik.' },
   'about.advantages': { title: 'Jak pracujemy', item1: 'Ustalamy oczekiwania', detail1: 'Poznajemy potrzeby obu stron i omawiamy kolejne kroki.', item2: 'Pozostajemy w kontakcie', detail2: 'Ułatwiamy wymianę informacji i uzgodnienie terminu rozmowy.' },
   'services.hero': { title: 'Nasze usługi', text: 'Rekrutacja pracowników i wsparcie dla osób szukających pracy.' },
