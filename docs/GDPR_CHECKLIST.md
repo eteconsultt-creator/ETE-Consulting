@@ -1,0 +1,12 @@
+# Owner and legal review checklist
+
+- Confirm the controller, registration address, contact, official registry link and KRAZ entry. Confirm whether a DPO is required and provide applicable contact details. Review permissions for recruitment, temporary work and services for foreign nationals.
+- Approve purpose, lawful basis, required fields and recipients separately for employer inquiries, candidate applications, future recruitment and marketing. Verify when and how profiles may be shared with prospective employers.
+- Record processing activities, processor agreements, subprocessors, international transfers and safeguards. Decide whether a DPIA or legitimate-interest assessment is required. Review hosting, backups, logs and any future email or CAPTCHA provider.
+- Approve category-specific retention and legal-hold procedures. Confirm identity before releasing personal information. Provide a clear contact route and allow withdrawal of optional permissions. Agree how restrictions, objections and complaints are escalated.
+- Approve the privacy policy, audience notices, cookie policy and terms in each language. Assess B2B and B2C separately. Determine whether any terms create a consumer distance contract and which withdrawal rights apply. Have counsel assess Polish electronic services law and electronic communications rules.
+- Review whether the site's actual services fall within the Polish Accessibility Act or European Accessibility Act. Check covered electronic commerce, the operator's status and any applicable exemptions. Engineering accessibility tests alone cannot establish applicability or compliance.
+- Define a breach contact and escalation path. Contain the incident, preserve evidence, document affected categories and risk, and assess notification. Under GDPR Article 33, notify the competent authority without undue delay and, where feasible, within 72 hours after awareness unless the breach is unlikely to present a risk. Assess when affected individuals must be informed under Article 34.
+- Approve job-advertisement claims, KRAZ disclosures, actual employers and temporary work labels. Review all job templates before use.
+
+[GDPR, including Articles 13, 30, 33 and 34](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/) · [Polish Electronic Communications Law](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001221) · [KRAZ register](https://stor.praca.gov.pl/portal/kraz/oKraz) · [Polish Accessibility Act guidance](https://www.gov.pl/web/dostepnosc-cyfrowa/polski-akt-o-dostepnosci--uslugi-handlu-elektronicznego)

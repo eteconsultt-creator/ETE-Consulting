@@ -1,0 +1,53 @@
+const en = {
+  skip: 'Skip to content', navigation: 'Main navigation', languages: 'Language',
+  company: 'Company name', employerName: 'Contact person', candidateName: 'Full name',
+  email: 'Email', phone: 'Phone number', employees: 'Number of employees needed',
+  employment: 'Preferred type of employment', select: 'Select an option',
+  details: 'Additional information (optional)', consent: 'I agree to the processing of my data as described in the',
+  required: 'Complete this field with valid information.', phoneError: 'Enter a phone number with 7 to 15 digits.',
+  emailError: 'Enter a valid email address.', employeesError: 'Enter a whole number between 1 and 9,999.',
+  consentError: 'Confirm your consent before sending.', success: 'Your inquiry has been received.',
+  busy: 'Sending…', invalid: 'Check the highlighted fields.', limited: 'Too many requests. Please try again later.',
+  failed: 'Your inquiry could not be sent. Please try again.', preview: 'Draft preview', back: 'Back to the editor',
+  'full-time': 'Full-time', 'part-time': 'Part-time', temporary: 'Temporary', flexible: 'Open to options',
+};
+const uk: typeof en = {
+  skip: 'Перейти до основного вмісту', navigation: 'Головна навігація', languages: 'Мова',
+  company: 'Назва компанії', employerName: 'Контактна особа', candidateName: 'Ім’я та прізвище',
+  email: 'Електронна пошта', phone: 'Номер телефону', employees: 'Потрібна кількість працівників',
+  employment: 'Бажаний тип зайнятості', select: 'Оберіть варіант',
+  details: 'Додаткова інформація (необов’язково)', consent: 'Погоджуюся на обробку даних відповідно до документа',
+  required: 'Перевірте дані в цьому полі.', phoneError: 'Введіть номер телефону з 7–15 цифр.',
+  emailError: 'Введіть дійсну адресу електронної пошти.', employeesError: 'Введіть ціле число від 1 до 9999.',
+  consentError: 'Підтвердьте згоду перед надсиланням.', success: 'Ми отримали ваше звернення.',
+  busy: 'Надсилаємо…', invalid: 'Перевірте виділені поля.', limited: 'Забагато запитів. Спробуйте пізніше.',
+  failed: 'Не вдалося надіслати звернення. Спробуйте ще раз.', preview: 'Перегляд чернетки', back: 'До редактора',
+  'full-time': 'Повна зайнятість', 'part-time': 'Часткова зайнятість', temporary: 'Тимчасова робота', flexible: 'Розглядаю різні варіанти',
+};
+const ru: typeof en = {
+  skip: 'Перейти к основному содержимому', navigation: 'Основная навигация', languages: 'Язык',
+  company: 'Название компании', employerName: 'Контактное лицо', candidateName: 'Имя и фамилия',
+  email: 'Электронная почта', phone: 'Номер телефона', employees: 'Требуемое количество сотрудников',
+  employment: 'Предпочтительный вид занятости', select: 'Выберите вариант',
+  details: 'Дополнительная информация (необязательно)', consent: 'Соглашаюсь на обработку данных в соответствии с документом',
+  required: 'Проверьте данные в этом поле.', phoneError: 'Введите номер телефона из 7–15 цифр.',
+  emailError: 'Введите действительный адрес электронной почты.', employeesError: 'Введите целое число от 1 до 9999.',
+  consentError: 'Подтвердите согласие перед отправкой.', success: 'Мы получили ваше обращение.',
+  busy: 'Отправляем…', invalid: 'Проверьте выделенные поля.', limited: 'Слишком много запросов. Попробуйте позже.',
+  failed: 'Не удалось отправить обращение. Попробуйте ещё раз.', preview: 'Просмотр черновика', back: 'К редактору',
+  'full-time': 'Полная занятость', 'part-time': 'Частичная занятость', temporary: 'Временная работа', flexible: 'Рассматриваю разные варианты',
+};
+const pl: typeof en = {
+  skip: 'Przejdź do treści', navigation: 'Nawigacja główna', languages: 'Język',
+  company: 'Nazwa firmy', employerName: 'Osoba kontaktowa', candidateName: 'Imię i nazwisko',
+  email: 'Adres e-mail', phone: 'Numer telefonu', employees: 'Liczba potrzebnych pracowników',
+  employment: 'Preferowany rodzaj zatrudnienia', select: 'Wybierz opcję',
+  details: 'Dodatkowe informacje (opcjonalnie)', consent: 'Wyrażam zgodę na przetwarzanie danych zgodnie z dokumentem',
+  required: 'Sprawdź dane w tym polu.', phoneError: 'Wpisz numer telefonu składający się z 7–15 cyfr.',
+  emailError: 'Wpisz prawidłowy adres e-mail.', employeesError: 'Wpisz liczbę całkowitą od 1 do 9999.',
+  consentError: 'Potwierdź zgodę przed wysłaniem.', success: 'Otrzymaliśmy Twoje zgłoszenie.',
+  busy: 'Wysyłanie…', invalid: 'Sprawdź oznaczone pola.', limited: 'Zbyt wiele zgłoszeń. Spróbuj później.',
+  failed: 'Nie udało się wysłać zgłoszenia. Spróbuj ponownie.', preview: 'Podgląd wersji roboczej', back: 'Wróć do edytora',
+  'full-time': 'Pełny etat', 'part-time': 'Niepełny etat', temporary: 'Praca tymczasowa', flexible: 'Rozważam różne opcje',
+};
+export const messages = { uk, ru, en, pl };
