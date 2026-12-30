@@ -4,6 +4,8 @@ A multilingual recruitment website and administration panel for employer and can
 
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/eteconsultt-creator/ETE-Consulting)
 
+![ETE Consulting homepage](docs/preview.png)
+
 ## Browser preview
 
 Create a Codespace using the button above. With the default GitHub image, run these commands in the Codespace terminal from the repository root. Keep port 3000 private and use demo data only.
